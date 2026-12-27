@@ -1,4 +1,4 @@
-[[API DESIGN]]
+[[API/API  Design/API DESIGN]]
 # API Patterns
 
 **API patterns** are common ways of designing APIs so they are consistent, scalable, maintainable, and easy for clients to use.
